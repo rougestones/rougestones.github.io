@@ -1,0 +1,428 @@
+/* Importación de tipografías */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Exo+2:wght@400;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Exo 2', sans-serif;
+  background-color: #0a0a0a;
+  color: #e0e0e0;
+}
+
+/* Fondo aplicado a todas las secciones */
+section {
+  background: rgba(0,0,0,0.6);
+}
+
+/* Header */
+header {
+  position: fixed;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 15px 30px;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 1000;
+}
+
+.logo {
+  color: #ffffff;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.5rem;
+  margin-right: 30px;
+  letter-spacing: 2px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #00bfff;
+  text-decoration: none;
+  transition: color 0.3s;
+  font-size: 1rem;
+  font-family: 'Exo 2', sans-serif;
+}
+
+nav a:hover {
+  color: #00ffff;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 1200px;
+  padding: 40px;
+  gap: 40px;
+}
+
+.hero-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+/* Imagen del producto con efecto palpitante */
+.hero-img {
+  width: 600px;
+  animation: pulseGlow 2.5s infinite ease-in-out;
+}
+
+@keyframes pulseGlow {
+  0%   { filter: drop-shadow(0 0 20px #00bfff); }
+  50%  { filter: drop-shadow(0 0 50px #00ffff); }
+  100% { filter: drop-shadow(0 0 20px #00bfff); }
+}
+
+.hero-right {
+  flex: 1;
+  text-align: left;
+}
+
+.hero h1 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 3.2rem;
+  margin-bottom: 10px;
+  color: #00bfff;
+  letter-spacing: 2px;
+}
+
+.slogan {
+  font-family: 'Exo 2', sans-serif;
+  font-size: 1.4rem;
+  color: #00ffff;
+  margin-bottom: 20px;
+}
+
+.descripcion {
+  font-family: 'Exo 2', sans-serif;
+  font-size: 1.1rem;
+  color: #ccc;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.cta {
+  display: inline-block;
+  padding: 12px 30px;
+  background-color: #00bfff;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background 0.3s;
+  text-decoration: none;
+  font-family: 'Exo 2', sans-serif;
+}
+
+.cta:hover {
+  background-color: #00ffff;
+}
+
+/* Sección de Arquitectura (Tecnología) */
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 60px 20px;
+  background: transparent;
+}
+
+.features h2 {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 10px;
+  font-size: 2.4rem;
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 1.5px;
+}
+
+.features .subtitle {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: rgba(255,255,255,0.75);
+  margin-bottom: 35px;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  font-family: 'Exo 2', sans-serif;
+}
+
+.feature h3 {
+  color: #00bfff;
+  margin-bottom: 12px;
+  font-size: 1.4rem;
+  font-weight: 600;
+  font-family: 'Orbitron', sans-serif;
+}
+
+.feature p {
+  color: #e0e0e0;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 10px;
+  font-family: 'Exo 2', sans-serif;
+}
+
+/* Aplicaciones */
+.applications {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.applications h2 {
+  color: #ffffff;
+  margin-bottom: 10px;
+  font-size: 2.4rem;
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 1.5px;
+}
+
+.applications .subtitle {
+  color: rgba(255,255,255,0.75);
+  margin-bottom: 35px;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  font-family: 'Exo 2', sans-serif;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, auto);
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  background: transparent;
+}
+
+.card {
+  background-color: rgba(26, 26, 26, 0.40);
+  border-radius: 12px;
+  text-align: center;
+  padding: 30px;
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  background-color: rgb(26, 26, 26);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.card h3 {
+  color: #00bfff;
+  margin-top: 20px;
+  font-size: 1.3rem;
+  font-family: 'Orbitron', sans-serif;
+}
+
+.card p {
+  font-size: 1rem;
+  color: #ccc;
+  margin-top: 12px;
+  font-family: 'Exo 2', sans-serif;
+}
+
+/* Ventajas */
+.advantages {
+  text-align: center;
+  padding: 50px 20px; /* antes estaba en 80px, lo reducimos */
+}
+
+.advantages h2 {
+  color: #ffffff;
+  margin-bottom: 5px; /* reducimos el espacio debajo del título */
+  font-size: 2.4rem;
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 1.5px;
+}
+
+.advantages .subtitle {
+  color: rgba(255,255,255,0.75);
+  margin-bottom: 20px; /* reducimos el espacio debajo del subtítulo */
+  font-size: 1.2rem;
+  line-height: 1.6;
+  font-family: 'Exo 2', sans-serif;
+}
+
+.adv-grid {
+  display: flex;
+  justify-content: center;
+  gap: 25px; /* reducimos el espacio entre tarjetas */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.adv-card {
+  background-color: transparent;
+  border: 1px solid #444;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: left;
+  flex: 1;
+  min-width: 250px;
+}
+
+.adv-card h3 {
+  color: #00bfff;
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+  font-family: 'Orbitron', sans-serif;
+}
+
+.adv-card p {
+  color: #e0e0e0;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 12px;
+  font-family: 'Exo 2', sans-serif;
+}
+
+/* Especificaciones */
+.specs {
+  padding: 80px 40px;
+  text-align: center;
+  background: transparent;
+}
+
+.specs h2 {
+  color: #ffffff;
+  margin-bottom: 40px;
+  font-family: 'Orbitron', sans-serif;
+}
+
+.specs-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.specs-img {
+  width: 400px;
+}
+
+.specs ul {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+.specs li {
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+  color: #ccc;
+  font-family: 'Exo 2', sans-serif;
+}
+
+.specs-action {
+  display: inline-flex;       /* precio y botón en la misma fila */
+  align-items: center;
+  gap: 20px;                  /* espacio pequeño entre precio y botón */
+  margin-top: 25px;
+}
+
+.specs-action .price {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #ffffff;             /* precio en blanco */
+  font-family: 'Orbitron', sans-serif;
+}
+
+.specs-action .cta {
+  padding: 12px 30px;
+  background-color: #00bfff;
+  border-radius: 25px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 1rem;
+  font-family: 'Exo 2', sans-serif;
+  transition: background 0.3s;
+}
+
+.specs-action .cta:hover {
+  background-color: #00ffff;
+}
+
+/* Contacto */
+.contact {
+  text-align: center;
+  padding: 80px 0;
+  background: transparent;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+input, textarea {
+  width: 300px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #222;
+  color: #fff;
+}
+
+button {
+  background-color: #00bfff;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 20px;
+  color: #fff;
+  cursor: pointer;
+  font-family: 'Exo 2', sans-serif;
+}
+
+button:hover {
+  background-color: #00ffff;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+  margin-top: auto; /* empuja el footer hacia abajo */
+}
